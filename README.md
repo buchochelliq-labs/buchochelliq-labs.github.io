@@ -8,6 +8,14 @@ Live at **https://buchochelliq-labs.github.io/**.
 Each project keeps its own docs site at `https://buchochelliq-labs.github.io/<repo>/`.
 This site links to those sites. It doesn't duplicate them.
 
+## Where it's linked from
+
+- **Org profile:** the README in [`buchochelliq-labs/.github`](https://github.com/buchochelliq-labs/.github)
+  (`profile/README.md`) links here, so the site shows on
+  [github.com/buchochelliq-labs](https://github.com/buchochelliq-labs).
+- **About page:** `docs/about.md` is a shortened copy of that profile README. If you
+  change one, update the other.
+
 ## Develop
 
 ```sh
@@ -31,3 +39,6 @@ mkdocs serve                    # http://127.0.0.1:8000
 1. Add `docs/projects/<name>.md`.
 2. Add it to `nav` in `mkdocs.yml` and to the cards in `docs/index.md`.
 3. If the repository prefix doesn't match an existing group, add one to `GROUPS` in `scripts/gen_catalog.py`.
+
+New repositories need none of this to appear on [All repositories](https://buchochelliq-labs.github.io/catalog/).
+The nightly deploy picks them up. Follow these steps only to give a project its own card and overview page.

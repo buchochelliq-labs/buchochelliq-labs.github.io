@@ -16,3 +16,7 @@ technologies, experiment with AI, and turn interesting ideas into real projects.
 - A little curiosity and a lot of imagination go into everything we build.
 
 *In memory of my wonderful Mum.* 💜
+
+---
+
+This page is adapted from our [GitHub organisation profile](https://github.com/buchochelliq-labs).
