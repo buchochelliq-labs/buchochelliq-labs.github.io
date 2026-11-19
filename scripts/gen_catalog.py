@@ -24,10 +24,12 @@ GROUPS: list[tuple[str, str, callable]] = [
      lambda n: n.startswith("intentumdiff-") and not n.endswith("-parser")),
     ("IntentumDiff: language parsers", "intentumdiff-parsers",
      lambda n: n.startswith("intentumdiff-") and n.endswith("-parser")),
-    ("OpenDataSuite and analytics engineering", "data",
-     lambda n: n.startswith("open-data-suite") or n in {"dbt-skills", "homebrew-tap"}),
+    ("Verlato", "verlato", lambda n: n.startswith("verlato")),
+    ("Data and analytics engineering", "data",
+     lambda n: n.startswith("open-data-suite")
+     or n in {"dbt-skills", "homebrew-tap", "pairity", "featlas"}),
     ("rs-rich", "rs-rich", lambda n: n.startswith("rs-rich")),
-    ("Tooling and organisation", "other", lambda n: True),
+    ("Other projects and tooling", "other", lambda n: True),
 ]
 
 HIDDEN = {".github"}
@@ -41,7 +43,11 @@ FALLBACK_DESCRIPTIONS = {
     "rs-rich-cli": "Python's rich, ported to Rust byte for byte, plus the intuiTUIve TUI framework.",
     "rs-rich-doom": "Doom in the terminal, drawn and driven by rs-rich.",
     "rs-rich-marketplace": "The signed plugin marketplace index for rs-rich.",
-    "release-kit": "The org's release standard: one file, one command, every registry.",
+    "release-asset-bundle": "rab (formerly release-kit): the org's release standard. One file, one command, every registry.",
+    "verlato-core": "Release notes drafted from what your code actually changed, powered by IntentumDiff.",
+    "pairity": "Configurable data regression testing, starting with Databricks.",
+    "limiara-core": "Early-stage, open-core, plugin-native customer-operations platform (CRM first).",
+    f"{ORG}.github.io": "This site: the org landing page and docs hub, built with MkDocs Material.",
 }
 
 
@@ -108,7 +114,9 @@ def render(repos: list[dict]) -> str:
         out += ["| Repository | Description | Language | Docs |", "|---|---|---|---|"]
         for r in items:
             docs = ""
-            if r.get("has_pages"):
+            if r["name"] == f"{ORG}.github.io":
+                docs = f"[Site](https://{ORG}.github.io/)"
+            elif r.get("has_pages"):
                 docs = f"[Site](https://{ORG}.github.io/{r['name']}/)"
             elif r.get("homepage"):
                 docs = f"[Site]({r['homepage']})"

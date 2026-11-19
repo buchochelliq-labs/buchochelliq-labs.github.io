@@ -20,3 +20,5 @@ cargo add rs-rich
 |---|---|
 | [rs-rich-marketplace](https://github.com/buchochelliq-labs/rs-rich-marketplace) | The signed plugin index that `rich plugin` reads. [Browse it on the web](https://buchochelliq-labs.github.io/rs-rich-marketplace/). |
 | [rs-rich-doom](https://github.com/buchochelliq-labs/rs-rich-doom) | Doom in the terminal, drawn and driven by rs-rich and intuiTUIve |
+
+Other projects in the org use rs-rich for their terminal output, including [Pairity](pairity.md) and [featlas](featlas.md).

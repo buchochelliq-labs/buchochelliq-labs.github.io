@@ -1,6 +1,6 @@
 # All repositories
 
-Every public repository in [buchochelliq-labs](https://github.com/buchochelliq-labs), grouped by project (89 in total).
+Every public repository in [buchochelliq-labs](https://github.com/buchochelliq-labs), grouped by project (93 in total).
 
 !!! note "Generated page"
     This page is rebuilt from the GitHub API on every deploy by `scripts/gen_catalog.py`. Don't edit it by hand.
@@ -27,14 +27,22 @@ Every public repository in [buchochelliq-labs](https://github.com/buchochelliq-l
 
 [`abap`](https://github.com/buchochelliq-labs/intentumdiff-abap-parser) · [`adf`](https://github.com/buchochelliq-labs/intentumdiff-adf-parser) · [`asciidoc`](https://github.com/buchochelliq-labs/intentumdiff-asciidoc-parser) · [`asm`](https://github.com/buchochelliq-labs/intentumdiff-asm-parser) · [`assemblyscript`](https://github.com/buchochelliq-labs/intentumdiff-assemblyscript-parser) · [`astro`](https://github.com/buchochelliq-labs/intentumdiff-astro-parser) · [`bash`](https://github.com/buchochelliq-labs/intentumdiff-bash-parser) · [`clojure`](https://github.com/buchochelliq-labs/intentumdiff-clojure-parser) · [`cmake`](https://github.com/buchochelliq-labs/intentumdiff-cmake-parser) · [`cpp`](https://github.com/buchochelliq-labs/intentumdiff-cpp-parser) · [`csharp`](https://github.com/buchochelliq-labs/intentumdiff-csharp-parser) · [`css`](https://github.com/buchochelliq-labs/intentumdiff-css-parser) · [`dart`](https://github.com/buchochelliq-labs/intentumdiff-dart-parser) · [`databricks`](https://github.com/buchochelliq-labs/intentumdiff-databricks-parser) · [`dax`](https://github.com/buchochelliq-labs/intentumdiff-dax-parser) · [`delphi`](https://github.com/buchochelliq-labs/intentumdiff-delphi-parser) · [`dockerfile`](https://github.com/buchochelliq-labs/intentumdiff-dockerfile-parser) · [`elixir`](https://github.com/buchochelliq-labs/intentumdiff-elixir-parser) · [`freebasic`](https://github.com/buchochelliq-labs/intentumdiff-freebasic-parser) · [`generic`](https://github.com/buchochelliq-labs/intentumdiff-generic-parser) · [`gitignore`](https://github.com/buchochelliq-labs/intentumdiff-gitignore-parser) · [`go`](https://github.com/buchochelliq-labs/intentumdiff-go-parser) · [`gomod`](https://github.com/buchochelliq-labs/intentumdiff-gomod-parser) · [`graphql`](https://github.com/buchochelliq-labs/intentumdiff-graphql-parser) · [`groovy`](https://github.com/buchochelliq-labs/intentumdiff-groovy-parser) · [`haskell`](https://github.com/buchochelliq-labs/intentumdiff-haskell-parser) · [`html`](https://github.com/buchochelliq-labs/intentumdiff-html-parser) · [`ini`](https://github.com/buchochelliq-labs/intentumdiff-ini-parser) · [`java`](https://github.com/buchochelliq-labs/intentumdiff-java-parser) · [`js-ts`](https://github.com/buchochelliq-labs/intentumdiff-js-ts-parser) · [`json`](https://github.com/buchochelliq-labs/intentumdiff-json-parser) · [`kotlin`](https://github.com/buchochelliq-labs/intentumdiff-kotlin-parser) · [`latex`](https://github.com/buchochelliq-labs/intentumdiff-latex-parser) · [`lua`](https://github.com/buchochelliq-labs/intentumdiff-lua-parser) · [`make`](https://github.com/buchochelliq-labs/intentumdiff-make-parser) · [`markdown`](https://github.com/buchochelliq-labs/intentumdiff-markdown-parser) · [`mdx`](https://github.com/buchochelliq-labs/intentumdiff-mdx-parser) · [`ocaml`](https://github.com/buchochelliq-labs/intentumdiff-ocaml-parser) · [`odin`](https://github.com/buchochelliq-labs/intentumdiff-odin-parser) · [`perl`](https://github.com/buchochelliq-labs/intentumdiff-perl-parser) · [`php`](https://github.com/buchochelliq-labs/intentumdiff-php-parser) · [`plsql`](https://github.com/buchochelliq-labs/intentumdiff-plsql-parser) · [`po`](https://github.com/buchochelliq-labs/intentumdiff-po-parser) · [`postscript`](https://github.com/buchochelliq-labs/intentumdiff-postscript-parser) · [`powershell`](https://github.com/buchochelliq-labs/intentumdiff-powershell-parser) · [`proto`](https://github.com/buchochelliq-labs/intentumdiff-proto-parser) · [`puppet`](https://github.com/buchochelliq-labs/intentumdiff-puppet-parser) · [`python`](https://github.com/buchochelliq-labs/intentumdiff-python-parser) · [`qsharp`](https://github.com/buchochelliq-labs/intentumdiff-qsharp-parser) · [`r`](https://github.com/buchochelliq-labs/intentumdiff-r-parser) · [`reasonml`](https://github.com/buchochelliq-labs/intentumdiff-reasonml-parser) · [`ruby`](https://github.com/buchochelliq-labs/intentumdiff-ruby-parser) · [`rust`](https://github.com/buchochelliq-labs/intentumdiff-rust-parser) · [`sas`](https://github.com/buchochelliq-labs/intentumdiff-sas-parser) · [`scala`](https://github.com/buchochelliq-labs/intentumdiff-scala-parser) · [`scss`](https://github.com/buchochelliq-labs/intentumdiff-scss-parser) · [`sql`](https://github.com/buchochelliq-labs/intentumdiff-sql-parser) · [`squirrel`](https://github.com/buchochelliq-labs/intentumdiff-squirrel-parser) · [`svelte`](https://github.com/buchochelliq-labs/intentumdiff-svelte-parser) · [`swift`](https://github.com/buchochelliq-labs/intentumdiff-swift-parser) · [`terraform`](https://github.com/buchochelliq-labs/intentumdiff-terraform-parser) · [`toml`](https://github.com/buchochelliq-labs/intentumdiff-toml-parser) · [`tsql`](https://github.com/buchochelliq-labs/intentumdiff-tsql-parser) · [`vbnet`](https://github.com/buchochelliq-labs/intentumdiff-vbnet-parser) · [`vue`](https://github.com/buchochelliq-labs/intentumdiff-vue-parser) · [`wat`](https://github.com/buchochelliq-labs/intentumdiff-wat-parser) · [`xml`](https://github.com/buchochelliq-labs/intentumdiff-xml-parser) · [`yaml`](https://github.com/buchochelliq-labs/intentumdiff-yaml-parser) · [`zig`](https://github.com/buchochelliq-labs/intentumdiff-zig-parser)
 
-## OpenDataSuite and analytics engineering { #data }
+## Verlato { #verlato }
+
+| Repository | Description | Language | Docs |
+|---|---|---|---|
+| [verlato-core](https://github.com/buchochelliq-labs/verlato-core) | Release notes drafted from what your code actually changed, powered by IntentumDiff. | Rust | [Site](https://buchochelliq-labs.github.io/verlato-core/) |
+
+## Data and analytics engineering { #data }
 
 | Repository | Description | Language | Docs |
 |---|---|---|---|
 | [dbt-skills](https://github.com/buchochelliq-labs/dbt-skills) | Local-first dbt skills, project context and catalog grounding for coding agents. | Python |  |
+| [featlas](https://github.com/buchochelliq-labs/featlas) | Feature Engineering,Reverse Engineering and Forward Engineering with a Feature Specification | Rust |  |
 | [homebrew-tap](https://github.com/buchochelliq-labs/homebrew-tap) | Homebrew formulae: `brew install buchochelliq-labs/tap/ods`. | Ruby |  |
 | [open-data-suite](https://github.com/buchochelliq-labs/open-data-suite) | Rust-first, provider-neutral control plane for analytics engineering (dbt, Databricks). | Rust | [Site](https://buchochelliq-labs.github.io/open-data-suite/) |
 | [open-data-suite-ontology](https://github.com/buchochelliq-labs/open-data-suite-ontology) | Layered, provenance-preserving ontology served to agents over MCP. | Rust |  |
+| [pairity](https://github.com/buchochelliq-labs/pairity) | Configurable data regression testing, starting with Databricks. | Python |  |
 
 ## rs-rich { #rs-rich }
 
@@ -44,9 +52,10 @@ Every public repository in [buchochelliq-labs](https://github.com/buchochelliq-l
 | [rs-rich-doom](https://github.com/buchochelliq-labs/rs-rich-doom) | Doom in the terminal, drawn and driven by rs-rich. | C |  |
 | [rs-rich-marketplace](https://github.com/buchochelliq-labs/rs-rich-marketplace) | The signed plugin marketplace index for rs-rich. | Python | [Site](https://buchochelliq-labs.github.io/rs-rich-marketplace/) |
 
-## Tooling and organisation { #other }
+## Other projects and tooling { #other }
 
 | Repository | Description | Language | Docs |
 |---|---|---|---|
-| [buchochelliq-labs.github.io](https://github.com/buchochelliq-labs/buchochelliq-labs.github.io) |  |  |  |
-| [release-kit](https://github.com/buchochelliq-labs/release-kit) | The org's release standard: one file, one command, every registry. | Python | [Site](https://buchochelliq-labs.github.io/release-kit/) |
+| [buchochelliq-labs.github.io](https://github.com/buchochelliq-labs/buchochelliq-labs.github.io) | This site: the org landing page and docs hub, built with MkDocs Material. | Python | [Site](https://buchochelliq-labs.github.io/) |
+| [limiara-core](https://github.com/buchochelliq-labs/limiara-core) | Early-stage, open-core, plugin-native customer-operations platform (CRM first). | Rust | [Site](https://buchochelliq-labs.github.io/limiara-core/) |
+| [release-asset-bundle](https://github.com/buchochelliq-labs/release-asset-bundle) | rab (formerly release-kit): the org's release standard. One file, one command, every registry. | Python | [Site](https://buchochelliq-labs.github.io/release-asset-bundle/) |

@@ -1,16 +1,19 @@
-# release-kit
+# rab, the Release Asset Bundle
 
-**The Buchochelliq Labs release standard.**
+**The Buchochelliq Labs release standard.** rab was called release-kit until November 2026.
 
-One file, `release-kit.yml`, declares the packages that a repository publishes. One command,
+One file, `rab.yml`, declares the packages that a repository publishes. One command,
 `release.py tag`, tags a release. One workflow run then does the rest:
 
 - checks the release and reruns CI on the tagged commit
-- builds the artifacts and publishes them to GitHub Releases, crates.io, PyPI, npm and the VS Code Marketplace
+- builds the artifacts and publishes them to GitHub Releases, crates.io, PyPI, npm, the VS Code Marketplace, Open VSX, Homebrew and Chocolatey
 - waits for each registry to serve the new version, then installs and tries each package the way a new user would
 
-[Read the documentation](https://buchochelliq-labs.github.io/release-kit/){ .md-button .md-button--primary }
-[release-kit on GitHub](https://github.com/buchochelliq-labs/release-kit){ .md-button }
+[Read the documentation](https://buchochelliq-labs.github.io/release-asset-bundle/){ .md-button .md-button--primary }
+[release-asset-bundle on GitHub](https://github.com/buchochelliq-labs/release-asset-bundle){ .md-button }
+
+Moving a repository over from release-kit? Follow
+[Migrating from release-kit 1.x](https://buchochelliq-labs.github.io/release-asset-bundle/migrating-to-rab/).
 
 ## The rules
 

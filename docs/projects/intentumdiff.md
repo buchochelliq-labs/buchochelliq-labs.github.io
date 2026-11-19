@@ -25,6 +25,10 @@ The engine does all of the work. Every product surface is a thin binding over it
 | Bindings | [Python](https://github.com/buchochelliq-labs/intentumdiff-python), [Go](https://github.com/buchochelliq-labs/intentumdiff-go), [Java](https://github.com/buchochelliq-labs/intentumdiff-java) | Thin C-ABI wrappers |
 | Docs | [intentumdiff-docs](https://github.com/buchochelliq-labs/intentumdiff-docs) | The documentation site. Every example runs in CI. |
 
+## Built on IntentumDiff
+
+[Verlato](verlato.md) uses the engine to draft release notes from what each commit actually changed.
+
 ## Language parsers
 
 Each supported language is a tree-sitter-based Wasm plugin in its own repository.

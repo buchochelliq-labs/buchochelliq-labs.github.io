@@ -36,6 +36,10 @@ mkdocs serve                    # http://127.0.0.1:8000
 
 ## Adding a project
 
+Project pages are grouped under **Projects** in `nav` in `mkdocs.yml`: code review and releases,
+data and analytics engineering, and terminal. Put a new page in the group that fits it, or add a group.
+
+
 1. Add `docs/projects/<name>.md`.
 2. Add it to `nav` in `mkdocs.yml` and to the cards in `docs/index.md`.
 3. If the repository prefix doesn't match an existing group, add one to `GROUPS` in `scripts/gen_catalog.py`.

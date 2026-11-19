@@ -8,7 +8,7 @@ hide:
 
 # :material-elephant:{ .lg } Buchochelliq Labs
 
-<p>We explore emerging technologies and turn curious ideas into open-source tools: semantic code review, analytics engineering, and rich terminals in Rust.</p>
+<p>We explore emerging technologies and turn curious ideas into open-source tools: semantic code review, release tooling, analytics engineering, and rich terminals in Rust.</p>
 
 [Explore the projects](projects/index.md){ .md-button .md-button--primary }
 [Browse every repository](catalog.md){ .md-button }
@@ -28,6 +28,15 @@ hide:
     [:octicons-arrow-right-24: Overview](projects/intentumdiff.md) ·
     [Docs](https://buchochelliq-labs.github.io/intentumdiff-docs/)
 
+-   :material-text-box-check-outline:{ .lg .middle } **Verlato**
+
+    ---
+
+    Release notes drafted from what your code actually changed. Verlato uses IntentumDiff to spot breaking changes behind vague commit messages.
+
+    [:octicons-arrow-right-24: Overview](projects/verlato.md) ·
+    [Docs](https://buchochelliq-labs.github.io/verlato-core/)
+
 -   :material-database-cog:{ .lg .middle } **OpenDataSuite**
 
     ---
@@ -45,6 +54,22 @@ hide:
 
     [:octicons-arrow-right-24: Overview](projects/dbt-skills.md)
 
+-   :material-table-sync:{ .lg .middle } **Pairity**
+
+    ---
+
+    Configurable data regression testing, starting with Databricks. It compares table pairs in parallel and reports every changed row.
+
+    [:octicons-arrow-right-24: Overview](projects/pairity.md)
+
+-   :material-function-variant:{ .lg .middle } **featlas**
+
+    ---
+
+    An implementation of the Feature Engineering Specification, with a Rust core, a CLI and MCP server, Python bindings and a Databricks target.
+
+    [:octicons-arrow-right-24: Overview](projects/featlas.md)
+
 -   :material-console:{ .lg .middle } **rs-rich**
 
     ---
@@ -54,20 +79,20 @@ hide:
     [:octicons-arrow-right-24: Overview](projects/rs-rich.md) ·
     [Docs](https://buchochelliq-labs.github.io/rs-rich-cli/)
 
--   :material-rocket-launch-outline:{ .lg .middle } **release-kit**
+-   :material-rocket-launch-outline:{ .lg .middle } **rab**
 
     ---
 
-    The org's release standard: one file declares the packages and one command tags the release. It publishes to every registry.
+    The org's release standard, formerly release-kit. One file declares the packages, one command tags the release, and it publishes to every registry.
 
-    [:octicons-arrow-right-24: Overview](projects/release-kit.md) ·
-    [Docs](https://buchochelliq-labs.github.io/release-kit/)
+    [:octicons-arrow-right-24: Overview](projects/rab.md) ·
+    [Docs](https://buchochelliq-labs.github.io/release-asset-bundle/)
 
 -   :material-view-grid-outline:{ .lg .middle } **Everything else**
 
     ---
 
-    Language parsers, bindings, ontologies, plugin marketplaces and taps. Every public repository is listed in one place.
+    Language parsers, bindings, ontologies, plugin marketplaces, taps and early-stage projects. Every public repository is listed in one place.
 
     [:octicons-arrow-right-24: All repositories](catalog.md)
 
