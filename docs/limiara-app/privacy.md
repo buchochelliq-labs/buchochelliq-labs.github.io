@@ -27,11 +27,14 @@ Only this, and none of it comes to us:
 
 | When you | What goes | To |
 | --- | --- | --- |
-| Look for an address | What you type and the suggestion you tap, sometimes with the country, the town and the first part of the postcode | Apple |
+| Look for an address | What you type and the suggestion you tap, sometimes with the country, the street, the town, where the town is and the first part of the postcode | Apple |
 | Open the map of your visits | The area the map shows | Apple |
 | Turn on **Map positions** | The addresses of your visits, to place them on the map and to ask when you arrive | Apple |
 | Ask for the route to a visit | Where your phone is, and the visit's address | Apple |
-| Tap **Navigate**, **Directions** or **Open in Maps** | The visit's address or map position | Apple Maps, Google Maps or Waze, as you choose |
+| Tap **Navigate** or **Directions** | The visit's address or map position | Apple Maps, Google Maps or Waze, as you choose |
+| Tap **Open in Maps** | The visit's address or map position | Apple Maps |
+| Start the app | A request to register the phone for notifications, with nothing about your work | Apple |
+| Share or export a battery report | How much power the app used | The app you choose |
 | Send a customer a message | The message | Your customer, from your phone |
 | Save a customer to your Contacts | The details you save | Your phone's Contacts, and iCloud if yours sync there |
 | Make a backup | An encrypted copy | The folder or app you choose |
@@ -41,13 +44,16 @@ Only this, and none of it comes to us:
 Address suggestions are on when you first use the app. You can turn them off in
 **Settings**, then **Address lookup**. Map positions are off until you turn them on.
 
+If you back up the whole iPhone, that backup may hold Limiara's encrypted files.
+
 Those companies look after what they receive under their own privacy policies.
 
 ## Your position
 
 We never receive or store where you are. The app sends your position to Apple
 only for a route, when you ask for one, and asks you before the first. If you turn on the
-question when you arrive, the iPhone watches for the address itself.
+question when you arrive, the iPhone, or the app while it is open, compares your
+position with the address. That happens on the phone.
 
 You can take back any permission in the iPhone's **Settings**, under **Limiara**.
 
@@ -60,8 +66,8 @@ Before you send a screenshot, check that it shows no customer's details.
 
 ## When you write to us
 
-We use your email address and what you write to answer you, and for nothing
-else. Please do not send us your customers' details.
+We use your email address and what you write to answer you and fix the problem,
+and for nothing else. We keep them only as long as we need them for that. Please do not send us your customers' details.
 
 ## Your customers' details
 
@@ -69,16 +75,25 @@ You decide what you keep about your customers, so looking after it is up to you.
 Deleted records stay in the recycle bin for a time. **Delete for good** removes
 them at once. Backups made before still hold them.
 
-**Delete this workspace** removes all your work from the phone. Backups stay where
-you saved them.
+**Delete this workspace** removes that workspace and its work from the phone.
+Backups stay where you saved them, and customers you saved to your Contacts stay
+there.
 
 If your firm runs its own Limiara server, your work is on that server too. Ask
 your firm how it looks after it.
 
-## Your rights
+## This website
 
-You can ask us what we hold about you, and ask us to correct it, delete it or
-give you a copy. Write to the address above. You can also complain to the data
+GitHub hosts this website, and its lettering comes from Google. Both see your
+internet address when you open a page. We do not track you here.
+
+## Why we may use your details, and your rights
+
+We use what you write to us, and what Apple gives us about a test, because we
+have a legitimate interest in answering you and fixing the app.
+
+You can ask us what we hold about you, and ask us to correct it, delete it, stop
+using it or give you a copy. Write to the address above. You can also complain to the data
 protection authority where you live.
 
 ## Changes

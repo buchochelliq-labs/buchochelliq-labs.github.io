@@ -13,7 +13,7 @@ Write to [n1ckyb@buchochelliq-labs.com](mailto:n1ckyb@buchochelliq-labs.com).
 Tell us:
 
 - what you did, what you expected and what happened;
-- the app's version, which is in **Settings**, under **About**;
+- the app's version, which is in the iPhone's own Settings, under **Limiara**, then **About**;
 - your iPhone model and its iOS version.
 
 **Never send your recovery key**, or your customers' names, numbers or addresses.
