@@ -84,8 +84,10 @@ your firm how it looks after it.
 
 ## This website
 
-GitHub hosts this website, and its lettering comes from Google. Both see your
-internet address when you open a page. We do not track you here.
+GitHub hosts this website, Cloudflare delivers it, and its lettering comes from
+Google. All three see your internet address when you open a page. Cloudflare also
+measures visits, such as which pages are opened and how fast they load. We have no
+advertising here.
 
 ## Why we may use your details, and your rights
 
