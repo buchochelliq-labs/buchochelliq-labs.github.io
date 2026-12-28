@@ -70,5 +70,8 @@ nav:
           - featlas: projects/featlas.md
       - Terminal:
           - rs-rich: projects/rs-rich.md
+  - Limiara:
+      - Support: limiara-app/support.md
+      - Privacy: limiara-app/privacy.md
   - All repositories: catalog.md
   - About: about.md
